@@ -1,0 +1,37 @@
+/* Keep maps legible and long code examples scrollable in the RTD reader. */
+.wy-nav-content { max-width: 1020px; }
+.wy-nav-side, .wy-menu-vertical { background-color: #203440; }
+.wy-menu-vertical header, .wy-menu-vertical p.caption { color: #89d3f2; }
+.wy-menu-vertical a { font-size: 1rem; line-height: 1.45; color: #eef5fa; }
+.wy-menu-vertical a:hover { background-color: #355465; }
+.wy-side-nav-search input[type=text] { font-size: 1rem; padding: 9px 14px; border: 0; }
+.wy-nav-content .rst-content a { color: #126b99; }
+.wy-nav-content .rst-content a:hover { text-decoration: underline; }
+.rst-content h1, .rst-content h2, .rst-content h3 { color: #1c394b; line-height: 1.23; }
+.rst-content p, .rst-content li { line-height: 1.6; }
+.rst-content div[class^=highlight] pre, .rst-content pre.literal-block,
+.rst-content code.literal { font-size: .9rem; line-height: 1.55; }
+.rst-content .cell_output img, .rst-content img { max-width: 100%; height: auto; }
+.rst-content .cell_output { overflow-x: auto; }
+.rst-content .cell_input { padding: 0; border: 0; }
+.rst-content .cell_input .highlight { background-color: #f5f8fa; }
+.wy-nav-content .rst-content a.btn { color: #203440; }
+@media (max-width: 768px) {
+  .wy-nav-content { padding: 1.25rem; }
+  .rst-content h1 { font-size: 1.65rem; }
+  .rst-content h2 { font-size: 1.35rem; }
+  .wy-nav-top { background: #185d83; }
+}
+
+.tutorial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.4rem 0; }
+.rst-content .lesson { padding: 1.05rem 1.1rem; background: #f1f7fb; border-top: 3px solid #1b6c98; }
+.rst-content .lesson p { font-size: 1rem; margin-bottom: .45rem; }
+.rst-content .lesson p:first-child { color: #234357; font-size: 1.12rem; }
+.rst-content .lesson p:last-child { margin-bottom: 0; }
+.rst-content .lesson a { text-decoration: underline; text-underline-offset: 3px; }
+.rst-content .map-note { color: #3c5360; font-size: 1rem; margin-top: .75rem; }
+.rst-content .cell_output .highlight { background: #f5faf7; border-left: 3px solid #357570; }
+.rst-content .cell_output .highlight pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.rst-content .cell_output { margin-bottom: 1.3rem; }
+.rst-content .cell_output img { display: block; margin: .4rem auto; }
+@media (max-width: 900px) { .tutorial-grid { grid-template-columns: 1fr; } }

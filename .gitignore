@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+_build/
+docs/notebooks/
+data/
+outputs/
+*.npz
+*.h5ad
+!notebooks/inputs/preoptic.h5ad
+!notebooks/inputs/deep_starmap.h5ad
+.DS_Store
+Thumbs.db
+docs/inputs.md
